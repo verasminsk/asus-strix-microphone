@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# 08-install-lua-hook.sh — Устанавливает WirePlumber Lua hook для фиксации mic volume
+# 08-install-lua-hook.sh — Installs a WirePlumber Lua hook to fix mic volume
 #
-# Устанавливает:
+# Installs:
 #   ~/.config/wireplumber/scripts/fix-mic-volume.lua  (Lua hook)
-#   ~/.config/wireplumber/wireplumber.conf.d/50-fix-mic-volume.conf  (загрузка скрипта)
+#   ~/.config/wireplumber/wireplumber.conf.d/50-fix-mic-volume.conf  (loading script)
 #
-# Не устанавливает: systemd services, cron, внешние скрипты.
-# Всё работает нативно внутри WirePlumber.
+# Does not install: systemd services, cron, external scripts.
+# Everything works natively inside WirePlumber.
 set -euo pipefail
 
 SCRIPT_DIR="$HOME/.config/wireplumber/scripts"
