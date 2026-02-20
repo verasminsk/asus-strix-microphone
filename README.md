@@ -153,8 +153,8 @@ wpctl status             # should list Audio devices and sources
 
 ```bash
 # Clone or download the repo
-git clone https://github.com/<your-username>/fix-mic-volume.git
-cd fix-mic-volume
+git clone https://github.com/verasminsk/asus-strix-microphone.git
+cd asus-strix-microphone
 
 # Run the installer
 chmod +x 08-install-lua-hook.sh
